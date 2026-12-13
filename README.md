@@ -1,5 +1,7 @@
 # HealthGuard — Health Risk Awareness Concept
 
+[![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2FHealthGuard-Health-Risk-Awareness-System-181717?style=flat-square&logo=github)](https://github.com/kalyan870/HealthGuard-Health-Risk-Awareness-System) [![Primary language](https://img.shields.io/badge/Primary%20language-HTML-2563eb?style=flat-square)](https://github.com/kalyan870/HealthGuard-Health-Risk-Awareness-System) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://kalyan870.github.io/HealthGuard-Health-Risk-Awareness-System/)
+
 <p align="center"><strong>A health-awareness project concept for turning basic user inputs into an understandable risk estimate.</strong></p>
 
 ## Intended experience
