@@ -4,6 +4,12 @@
 
 <p align="center"><strong>A health-awareness project concept for turning basic user inputs into an understandable risk estimate.</strong></p>
 
+## Live preview
+
+![Live screenshot of HealthGuard — Health Risk Awareness Concept](docs/screenshots/live-preview.png)
+
+[Open the live app →](https://kalyan870.github.io/HealthGuard-Health-Risk-Awareness-System/)
+
 ## Intended experience
 
 The project description proposes an interface that accepts basic health-related inputs and presents an estimated risk level to support early awareness. Any eventual experience should explain the inputs and limits behind the estimate and direct users to qualified care for medical decisions.
